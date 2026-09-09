@@ -48,8 +48,8 @@ zplugin-install
 | `Ctrl + ->` / `Ctrl + <-` | `forward-word` / `backward-word` | Navigate between words |
 | `Alt + ->` | `forward-word` | Accept partial auto-suggestion word |
 | `Ctrl + \` | `autosuggest-toggle` | Toggle auto-suggestions visibility |
-| `Esc` | `vi-cmd-mode` | Enter Normal Vi mode (block cursor `█`) |
-| `i` / `a` | `vi-insert` | Enter Insert Vi mode (beam cursor `\|`) |
+| `Esc` | `vi-cmd-mode` | Enter Normal Vi mode (block cursor) |
+| `i` / `a` | `vi-insert` | Enter Insert Vi mode (beam cursor) |
 
 ---
 
